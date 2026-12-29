@@ -1,0 +1,27 @@
+{
+  "name": "seo-skills",
+  "title": "SEO Skills",
+  "headline": "keyword research, on-page fixes, content briefs, internal links and reading Search Console",
+  "description": "Agent skills for keyword research, on-page SEO and Search Console",
+  "intro": "SEO Skills is a free, open-source collection of 16 agent skills for keyword research, on-page fixes, content briefs, internal links and reading Search Console data. Each skill is a SKILL.md file that tells your agent what to check first, the order of work, the traps to avoid and how to prove a change helped. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For site owners, bloggers, freelancers, marketers and developers who look after a website's search traffic and want an agent that works like a careful SEO specialist. You get methods for choosing keywords, mapping them to pages, auditing and rewriting pages, planning links and redirects, and reading Search Console without misleading yourself, plus two small scripts for CTR opportunities and redirect testing. The skills never promise rankings, and the agent asks before it changes a live page.",
+  "accent": "#14532d",
+  "category": "productivity",
+  "topics": ["agent-skills", "ai-agents", "claude-code", "codex", "skills", "seo", "keyword-research", "on-page-seo", "technical-seo", "content-brief", "internal-linking", "search-console", "google-search-console", "structured-data", "schema-markup", "content-marketing", "aeo", "redirects"],
+  "tryFirst": [
+    { "problem": "My page shows in search but almost nobody clicks it", "skill": "low-ctr-query-fixes" },
+    { "problem": "My organic traffic dropped and I do not know why", "skill": "traffic-drop-diagnosis" },
+    { "problem": "Search Console says crawled, currently not indexed", "skill": "page-indexing-fixes" },
+    { "problem": "I need to know which keywords to write pages for", "skill": "keyword-research" },
+    { "problem": "I have to hand a keyword to a writer and get a good article back", "skill": "content-brief-writing" },
+    { "problem": "We are redesigning the site and changing URLs", "skill": "url-change-redirect-plan" }
+  ],
+  "faq": [
+    { "q": "What does average position mean in Google Search Console?", "a": "It is the average of your site's topmost position each time it appeared in results, across all the queries and searches in your filter. Read it per query, because a site-wide average mixes very different rankings and can worsen when you start appearing for new, low-ranking queries." },
+    { "q": "How long does SEO take to show results?", "a": "There is no fixed time. Changes are seen only after pages are crawled again, and the effect depends on the competition, the site's history and the size of the change. Measure each change against a baseline over equal periods instead of expecting a set date." },
+    { "q": "Why is my page crawled but not indexed?", "a": "Crawled, currently not indexed means the search engine fetched the page and chose not to index it for now, which often happens with thin, near-duplicate or weakly linked pages. Make the page clearly useful and different, link to it from strong pages, then request indexing once." },
+    { "q": "Do meta descriptions help ranking?", "a": "Google has said meta descriptions are not a ranking factor, but a good one can be shown as the snippet and win clicks. The search engine often writes its own snippet from the page when that matches the query better." },
+    { "q": "What is keyword cannibalization?", "a": "It is when several pages on one site target the same search need and the search engine keeps switching between them, so none ranks as well as one strong page would. Overlap is only a problem when it costs clicks; the fixes are merging, re-targeting, canonicals or changing internal links." },
+    { "q": "Can these skills guarantee higher rankings?", "a": "No. Nobody outside a search engine controls rankings. The skills help an agent find real problems, make careful changes with your approval and measure whether they helped." }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "seo-skills",
+  "description": "Keyword research, on-page fixes, content briefs, internal links and reading Search Console. 16 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "seo-skills",
+      "source": "./",
+      "description": "Keyword research, on-page fixes, content briefs, internal links and reading Search Console. 16 skills.",
+      "category": "productivity"
+    }
+  ]
+}

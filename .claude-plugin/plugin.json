@@ -1,0 +1,22 @@
+{
+  "name": "seo-skills",
+  "version": "1.0.0",
+  "description": "Keyword research, on-page fixes, content briefs, internal links and reading Search Console. 16 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/seo-skills/",
+  "repository": "https://github.com/asimcreative/seo-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "seo",
+    "keyword-research",
+    "on-page-seo"
+  ]
+}
