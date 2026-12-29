@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search Console Performance Report: free agent skill | SEO Skills</title>
+<meta name="description" content="Reads the Google Search Console Performance report correctly and turns it into a short monthly SEO report, explaining clicks, impressions, CTR and average...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/seo-skills/skill/search-console-performance-report/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SEO Skills">
+<meta property="og:title" content="Search Console Performance Report: free agent skill | SEO Skills">
+<meta property="og:description" content="Reads the Google Search Console Performance report correctly and turns it into a short monthly SEO report, explaining clicks, impressions, CTR and average position, filters, comparisons, regex, brand...">
+<meta property="og:url" content="https://asimcreative.github.io/seo-skills/skill/search-console-performance-report/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314532d'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/seo-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Search Console Performance Report","name":"Search Console Performance Report","description":"Reads the Google Search Console Performance report correctly and turns it into a short monthly SEO report, explaining clicks, impressions, CTR and average position, filters, comparisons, regex, brand versus non-brand, and the data's known gaps. Use when someone asks \"how do I read Search Console\", \"what does average position mean\", \"make an SEO report from GSC\", \"why do my query totals not add up\", or wants a monthly search performance summary.","url":"https://asimcreative.github.io/seo-skills/skill/search-console-performance-report/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"search console performance report, seo, keyword-research, on-page-seo, technical-seo, content-brief","isPartOf":{"@type":"CreativeWork","name":"SEO Skills","url":"https://asimcreative.github.io/seo-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/seo-skills/skill/search-console-performance-report/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SEO Skills","item":"https://asimcreative.github.io/seo-skills/"},{"@type":"ListItem","position":2,"name":"Search Console Performance Report","item":"https://asimcreative.github.io/seo-skills/skill/search-console-performance-report/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">SEO Skills</a> / Search Console Performance Report</nav>
+<h1>Search Console Performance Report</h1>
+<p>Reads the Google Search Console Performance report correctly and turns it into a short monthly SEO report, explaining clicks, impressions, CTR and average position, filters, comparisons, regex, brand versus non-brand, and the data's known gaps. Use when someone asks &quot;how do I read Search Console&quot;, &quot;what does average position mean&quot;, &quot;make an SEO report from GSC&quot;, &quot;why do my query totals not add up&quot;, or wants a monthly search performance summary.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/seo-skills/blob/main/skills/search-console-performance-report/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 16 skills</a></div>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<article class="skill">
+<p>The Performance report is the closest thing to ground truth about how a site appears in a search engine's results. It is also easy to misread. This skill explains what each number really measures, how to slice it, and how to write a report a business owner can act on.</p>
+<h2 id="access-and-scope-first">Access and scope first</h2>
+<ul><li>Ask which property the user has: a <strong>domain property</strong> covers all protocols and subdomains; a <strong>URL-prefix property</strong> covers only that exact prefix. Reports from the two can differ.</li><li>Ask which search type to look at. The report defaults to Web; Image, Video and News are separate, and Discover has its own report.</li><li>Note the date range. The report keeps about 16 months of data, and the last day or two are usually incomplete. End a report a few days before today.</li></ul>
+<h2 id="what-the-four-numbers-mean">What the four numbers mean</h2>
+<ul><li><strong>Clicks:</strong> clicks from a search result that took the user to the site. Clicks on some result features may count differently; check the help page for a specific feature.</li><li><strong>Impressions:</strong> how often a link to the site was shown in results the user could see. A result on page two only counts if the user went to page two.</li><li><strong>CTR:</strong> clicks divided by impressions.</li><li><strong>Average position:</strong> the average of the site's topmost position each time it appeared. It is not a rank tracker. A page shown at position 3 for one query and 40 for another averages to a number that describes neither.</li></ul>
+<p>Two rules follow from this. Always read position at the query level, not site wide. And when impressions rise sharply from new low-ranking queries, the average position worsens even if no ranking dropped.</p>
+<h2 id="why-totals-do-not-add-up">Why totals do not add up</h2>
+<p>The chart totals include all data. The query table hides queries that are too rare or private, to protect users, so the sum of rows in the Queries tab is usually below the chart total. Very long-tail sites can see a big gap. This is expected; mention it in reports so nobody thinks data is lost.</p>
+<p>Grouping also matters. By property, a query that shows two of the site's pages counts one impression. By page, each page counts its own. Totals per page can therefore exceed property totals.</p>
+<h2 id="slicing-the-data">Slicing the data</h2>
+<ul><li><strong>Compare mode:</strong> use the date picker's compare tab. Compare equal-length periods, and year over year for seasonal businesses.</li><li><strong>Filters:</strong> query, page, country, device, search appearance. Combine them to answer one question at a time (&quot;mobile clicks from the UK for the pricing page&quot;).</li><li><strong>Regex filters</strong> use RE2 syntax. Useful patterns:</li></ul>
+<pre><code class="language-text">Brand terms (replace with the real brand and its misspellings):
+(?i)acme|acmee|acme tools
+
+Question queries:
+^(how|what|why|when|where|which|who|can|does|is|are)\b
+
+Blog section pages (page filter):
+/blog/</code></pre>
+<p>Use &quot;does not match regex&quot; with the brand pattern to see non-brand performance, which is the better measure of SEO work.</p>
+<ul><li><strong>Exports:</strong> the interface export is capped (about a thousand rows per table). For more rows, use the API, a connector to a sheet or dashboard tool, or the bulk export to a data warehouse.</li></ul>
+<h2 id="building-the-monthly-report">Building the monthly report</h2>
+<p>Keep it to one page. A useful layout:</p>
+<ol><li><strong>Headline:</strong> clicks and impressions for the month versus the previous month and the same month last year, non-brand split out.</li><li><strong>What moved:</strong> top five queries and top five pages by gained clicks, and by lost clicks, each with a one-line reason if known.</li><li><strong>Opportunities:</strong> queries with high impressions and low CTR near the top of page one (see low-ctr-query-fixes), and pages in positions roughly 8 to 20 for valuable queries.</li><li><strong>Health:</strong> anything new in the Page indexing, Core Web Vitals, Manual actions and Security issues reports.</li><li><strong>Actions:</strong> what was done last month, what is planned next.</li></ol>
+<h2 id="reading-changes-honestly">Reading changes honestly</h2>
+<ul><li>A drop on one day may be a data delay or a reporting issue. Check the report's annotations and the search engine's status dashboard before raising an alarm.</li><li>Weekday and weekend patterns are normal for many sites. Use weekly or monthly views for trends.</li><li>A change in clicks with flat impressions points at CTR: title, snippet, or result features. A change in impressions points at rankings, indexing, or demand.</li><li>For a serious drop, use traffic-drop-diagnosis.</li></ul>
+<h2 id="boundaries">Boundaries</h2>
+<p>Reading the report is read only. Do not add or remove users from the property, change settings, submit sitemaps, or request removals unless the user asks for that specific action and confirms it. Keep exported data private; it can reveal business information.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/seo-skills --skill search-console-performance-report</code></pre><p>Or copy the <code>skills/search-console-performance-report</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#access-and-scope-first">Access and scope first</a></li><li><a href="#what-the-four-numbers-mean">What the four numbers mean</a></li><li><a href="#why-totals-do-not-add-up">Why totals do not add up</a></li><li><a href="#slicing-the-data">Slicing the data</a></li><li><a href="#building-the-monthly-report">Building the monthly report</a></li><li><a href="#reading-changes-honestly">Reading changes honestly</a></li><li><a href="#boundaries">Boundaries</a></li></ul></div>
+<div class="box"><h2>More SEO Skills</h2><ul><li><a href="../answer-ready-content/">Answer-Ready Content</a></li><li><a href="../content-brief-writing/">Content Brief Writing</a></li><li><a href="../content-refresh-plan/">Content Refresh Plan</a></li><li><a href="../internal-linking-plan/">Internal Linking Plan</a></li><li><a href="../keyword-cannibalization-fix/">Keyword Cannibalization Fix</a></li><li><a href="../keyword-page-mapping/">Keyword to Page Mapping</a></li><li><a href="../keyword-research/">Keyword Research</a></li><li><a href="../low-ctr-query-fixes/">Low CTR Query Fixes</a></li><li><a href="../on-page-seo-audit/">On-Page SEO Audit</a></li><li><a href="../page-indexing-fixes/">Page Indexing Fixes</a></li><li><a href="../serp-intent-analysis/">SERP Intent Analysis</a></li><li><a href="../structured-data-markup/">Structured Data Markup</a></li><li><a href="../title-tag-and-meta-description/">Title Tags and Meta Descriptions</a></li><li><a href="../traffic-drop-diagnosis/">Traffic Drop Diagnosis</a></li><li><a href="../url-change-redirect-plan/">URL Change and Redirect Plan</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://github.com/asimcreative/web-dev-skills">web-dev-skills</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

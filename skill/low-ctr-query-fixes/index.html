@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Low CTR Query Fixes: free agent skill | SEO Skills</title>
+<meta name="description" content="Finds queries and pages that get many impressions but few clicks for their position, works out why from the live results page, and rewrites titles, snippets...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/seo-skills/skill/low-ctr-query-fixes/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SEO Skills">
+<meta property="og:title" content="Low CTR Query Fixes: free agent skill | SEO Skills">
+<meta property="og:description" content="Finds queries and pages that get many impressions but few clicks for their position, works out why from the live results page, and rewrites titles, snippets or content to win more clicks, with a fair...">
+<meta property="og:url" content="https://asimcreative.github.io/seo-skills/skill/low-ctr-query-fixes/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314532d'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/seo-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Low CTR Query Fixes","name":"Low CTR Query Fixes","description":"Finds queries and pages that get many impressions but few clicks for their position, works out why from the live results page, and rewrites titles, snippets or content to win more clicks, with a fair before and after test. Use when someone asks \"high impressions low clicks\", \"low CTR in Search Console\", \"improve click-through rate\", \"my page ranks but nobody clicks\", or wants quick SEO wins from existing rankings.","url":"https://asimcreative.github.io/seo-skills/skill/low-ctr-query-fixes/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"low ctr query fixes, seo, keyword-research, on-page-seo, technical-seo, content-brief","isPartOf":{"@type":"CreativeWork","name":"SEO Skills","url":"https://asimcreative.github.io/seo-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/seo-skills/skill/low-ctr-query-fixes/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SEO Skills","item":"https://asimcreative.github.io/seo-skills/"},{"@type":"ListItem","position":2,"name":"Low CTR Query Fixes","item":"https://asimcreative.github.io/seo-skills/skill/low-ctr-query-fixes/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">SEO Skills</a> / Low CTR Query Fixes</nav>
+<h1>Low CTR Query Fixes</h1>
+<p>Finds queries and pages that get many impressions but few clicks for their position, works out why from the live results page, and rewrites titles, snippets or content to win more clicks, with a fair before and after test. Use when someone asks &quot;high impressions low clicks&quot;, &quot;low CTR in Search Console&quot;, &quot;improve click-through rate&quot;, &quot;my page ranks but nobody clicks&quot;, or wants quick SEO wins from existing rankings.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/seo-skills/blob/main/skills/low-ctr-query-fixes/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 16 skills</a></div>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<article class="skill">
+<p>A page in the top few results that few people click is losing traffic it has already earned. Often the cause is a title that does not match the query, a snippet that says nothing, or a results page crowded with other features. Some low CTR cannot be fixed and should be left alone. This skill separates the two.</p>
+<h2 id="get-the-right-export">Get the right export</h2>
+<p>From Search Console, Performance report, last 3 months, Web search:</p>
+<ol><li>Turn on all four metrics.</li><li>Export the Queries table, and separately the Pages table. For query and page together, filter by one page at a time, or use the API, which can return query and page in one table.</li><li>Remove brand queries with a regex filter. Brand CTR is naturally high and distorts the picture.</li></ol>
+<p>The script <a href="https://github.com/asimcreative/seo-skills/blob/main/skills/low-ctr-query-fixes/ctr-opportunities.mjs">ctr-opportunities.mjs</a> reads a Queries export (CSV) and lists rows where CTR is low compared with other queries at a similar position on the same site. Run it with <code>node ctr-opportunities.mjs Queries.csv</code>. It uses the site's own numbers as the baseline, because CTR by position varies a lot between industries and result layouts, and published averages do not fit every site.</p>
+<h2 id="shortlist">Shortlist</h2>
+<p>Keep queries that are:</p>
+<ul><li>At an average position of about 1 to 10. Below that, the fix is ranking, not clicks.</li><li>Well below the site's own median CTR for that position band.</li><li>Worth something: they match a page that serves the business.</li><li>Big enough to matter: enough impressions that a better CTR would change real clicks.</li></ul>
+<h2 id="find-the-cause-on-the-results-page">Find the cause on the results page</h2>
+<p>Search each query in the right market and look at the page as a searcher would:</p>
+<div class="table"><table><thead><tr><th>What you see</th><th>Likely cause</th><th>Fix</th></tr></thead><tbody><tr><td>Your title does not contain the words of the query</td><td>The page ranks for a variant the title ignores</td><td>Rewrite the title around the query wording</td></tr><tr><td>Your title was rewritten by the engine</td><td>Your own title fits the query poorly</td><td>Make it shorter and more descriptive of the page</td></tr><tr><td>Your snippet is a random sentence from the page</td><td>No good summary near the top</td><td>Write a clear opening paragraph and meta description</td></tr><tr><td>Competitors show stars, prices, images, dates</td><td>Their results look richer</td><td>Add valid structured data where eligible, add a strong image</td></tr><tr><td>An answer box or summary answers the question</td><td>The searcher got the answer without clicking</td><td>Accept lower CTR, or target the follow-up need</td></tr><tr><td>Ads, map pack or shopping results fill the top</td><td>Your result sits low on the screen</td><td>Little to fix in the snippet; judge by clicks, not CTR</td></tr><tr><td>Average position is good but only for a few impressions</td><td>Position is unstable</td><td>Fix ranking stability, not the title</td></tr><tr><td>Wrong page of yours shows for the query</td><td>Cannibalization or weak targeting</td><td>See keyword-cannibalization-fix</td></tr></tbody></table></div>
+<h2 id="rewrite-with-intent-in-mind">Rewrite with intent in mind</h2>
+<ul><li>Put the searcher's own words at the start of the title.</li><li>Answer the &quot;why this one&quot; question: a format, a scope, a proof point, or freshness that is real.</li><li>Make the first sentence of the page a direct answer, so the snippet the engine picks is useful.</li><li>Keep promises honest. A clickbait title that the page does not back up raises clicks and then bounces.</li></ul>
+<p>See title-tag-and-meta-description for title and description craft.</p>
+<h2 id="a-fair-test">A fair test</h2>
+<p>CTR depends on position, so comparisons must hold position roughly steady.</p>
+<ol><li>Record for each changed page: the main queries, impressions, clicks, CTR and average position over the 28 days before the change.</li><li>Note the change date. Request indexing in URL Inspection to speed up the recrawl.</li><li>Search the query after a few days to confirm the new title shows.</li><li>Compare the 28 days after the new title appeared with the 28 days before.</li><li>Judge success only if average position stayed within about a position of the baseline. If position moved, the CTR change is not a clean result.</li></ol>
+<p>Change one group of pages at a time so you can tell which edits helped. Keep a log of every version.</p>
+<h2 id="do-not-chase-these">Do not chase these</h2>
+<ul><li>Image, video or news search CTR with the same rules. Layouts differ.</li><li>Queries with only a handful of impressions. The numbers are noise.</li><li>Queries where the site appears for an unrelated meaning.</li></ul>
+<h2 id="approval">Approval</h2>
+<p>Title and content edits change live pages. Present the shortlist with the cause and the proposed rewrite for each, and only publish the changes the user approves. Record the old versions for rollback.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/seo-skills --skill low-ctr-query-fixes</code></pre><p>Or copy the <code>skills/low-ctr-query-fixes</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#get-the-right-export">Get the right export</a></li><li><a href="#shortlist">Shortlist</a></li><li><a href="#find-the-cause-on-the-results-page">Find the cause on the results page</a></li><li><a href="#rewrite-with-intent-in-mind">Rewrite with intent in mind</a></li><li><a href="#a-fair-test">A fair test</a></li><li><a href="#do-not-chase-these">Do not chase these</a></li><li><a href="#approval">Approval</a></li></ul></div>
+<div class="box"><h2>More SEO Skills</h2><ul><li><a href="../answer-ready-content/">Answer-Ready Content</a></li><li><a href="../content-brief-writing/">Content Brief Writing</a></li><li><a href="../content-refresh-plan/">Content Refresh Plan</a></li><li><a href="../internal-linking-plan/">Internal Linking Plan</a></li><li><a href="../keyword-cannibalization-fix/">Keyword Cannibalization Fix</a></li><li><a href="../keyword-page-mapping/">Keyword to Page Mapping</a></li><li><a href="../keyword-research/">Keyword Research</a></li><li><a href="../on-page-seo-audit/">On-Page SEO Audit</a></li><li><a href="../page-indexing-fixes/">Page Indexing Fixes</a></li><li><a href="../search-console-performance-report/">Search Console Performance Report</a></li><li><a href="../serp-intent-analysis/">SERP Intent Analysis</a></li><li><a href="../structured-data-markup/">Structured Data Markup</a></li><li><a href="../title-tag-and-meta-description/">Title Tags and Meta Descriptions</a></li><li><a href="../traffic-drop-diagnosis/">Traffic Drop Diagnosis</a></li><li><a href="../url-change-redirect-plan/">URL Change and Redirect Plan</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://github.com/asimcreative/web-dev-skills">web-dev-skills</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

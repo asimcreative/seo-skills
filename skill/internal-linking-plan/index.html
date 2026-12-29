@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Internal Linking Plan: free agent skill | SEO Skills</title>
+<meta name="description" content="Plans and audits the links between pages on one site so important pages get found, crawled and understood, covering hub pages, orphan pages, anchor text,...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/seo-skills/skill/internal-linking-plan/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SEO Skills">
+<meta property="og:title" content="Internal Linking Plan: free agent skill | SEO Skills">
+<meta property="og:description" content="Plans and audits the links between pages on one site so important pages get found, crawled and understood, covering hub pages, orphan pages, anchor text, click depth and a list of links to add. Use...">
+<meta property="og:url" content="https://asimcreative.github.io/seo-skills/skill/internal-linking-plan/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314532d'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/seo-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Internal Linking Plan","name":"Internal Linking Plan","description":"Plans and audits the links between pages on one site so important pages get found, crawled and understood, covering hub pages, orphan pages, anchor text, click depth and a list of links to add. Use when someone asks for \"internal linking\", \"which pages should I link to\", \"orphan pages\", \"anchor text for internal links\", \"topic clusters\" or \"pillar pages\", or a new page gets no impressions because nothing links to it.","url":"https://asimcreative.github.io/seo-skills/skill/internal-linking-plan/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"internal linking plan, seo, keyword-research, on-page-seo, technical-seo, content-brief","isPartOf":{"@type":"CreativeWork","name":"SEO Skills","url":"https://asimcreative.github.io/seo-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/seo-skills/skill/internal-linking-plan/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SEO Skills","item":"https://asimcreative.github.io/seo-skills/"},{"@type":"ListItem","position":2,"name":"Internal Linking Plan","item":"https://asimcreative.github.io/seo-skills/skill/internal-linking-plan/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">SEO Skills</a> / Internal Linking Plan</nav>
+<h1>Internal Linking Plan</h1>
+<p>Plans and audits the links between pages on one site so important pages get found, crawled and understood, covering hub pages, orphan pages, anchor text, click depth and a list of links to add. Use when someone asks for &quot;internal linking&quot;, &quot;which pages should I link to&quot;, &quot;orphan pages&quot;, &quot;anchor text for internal links&quot;, &quot;topic clusters&quot; or &quot;pillar pages&quot;, or a new page gets no impressions because nothing links to it.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/seo-skills/blob/main/skills/internal-linking-plan/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 16 skills</a></div>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<article class="skill">
+<p>Internal links are how visitors and crawlers move through a site. They tell the search engine which pages the site considers important and what each page is about, through the anchor text. They are one of the few ranking inputs the site owner fully controls, and they are often neglected after a site grows past a few dozen pages.</p>
+<h2 id="what-you-need">What you need</h2>
+<ul><li>A crawl of the site: every URL, the links between them, and their anchor text. A desktop crawler, a CMS plugin export, or a small script on a small site all work.</li><li>The list of priority pages: the ones that make money or leads, and the targets from the keyword map.</li><li>Search Console's Links report (internal links per page) and the Performance report per page.</li><li>The XML sitemap, to compare against what the crawl finds.</li></ul>
+<h2 id="audit-the-five-things-to-measure">Audit: the five things to measure</h2>
+<ol><li><strong>Orphan pages.</strong> URLs in the sitemap or in Search Console that no crawled page links to. The crawler cannot find them from the home page, and visitors never will.</li><li><strong>Click depth.</strong> How many clicks from the home page each page needs. Priority pages buried deep get less attention. Note the ones beyond three or four clicks.</li><li><strong>Links to priority pages.</strong> Count internal links pointing to each priority page. A key service page with two internal links while an old news post has fifty is a sign of an upside-down site.</li><li><strong>Anchor text.</strong> Group anchors pointing to each page. &quot;Click here&quot;, &quot;read more&quot; and bare URLs say nothing about the target. One page reached by five different topics in its anchors may be confusing the search engine.</li><li><strong>Broken and redirected links.</strong> Internal links that hit 404s or go through redirects. Fix them to point directly at the final URL.</li></ol>
+<h2 id="crawlable-links-only">Crawlable links only</h2>
+<p>The search engine reliably follows links written as an <code>a</code> element with an <code>href</code> attribute pointing to a real URL. These may not be followed:</p>
+<pre><code class="language-html">&lt;span onclick=&quot;location.href='/pricing/'&quot;&gt;Pricing&lt;/span&gt;
+&lt;a href=&quot;javascript:void(0)&quot; onclick=&quot;goTo('pricing')&quot;&gt;Pricing&lt;/a&gt;</code></pre>
+<p>Use a normal link instead:</p>
+<pre><code class="language-html">&lt;a href=&quot;/pricing/&quot;&gt;See pricing plans&lt;/a&gt;</code></pre>
+<p>Adding <code>rel=&quot;nofollow&quot;</code> to internal links does not save &quot;crawl budget&quot; or push value elsewhere. Leave internal links followable unless there is a specific reason.</p>
+<h2 id="plan-hubs-and-clusters">Plan: hubs and clusters</h2>
+<p>From the keyword map, take each parent topic and its children:</p>
+<ul><li>The <strong>hub</strong> page covers the broad topic and links to every child page with descriptive anchors.</li><li>Each <strong>child</strong> page links back to the hub and to its closest siblings where it helps the reader.</li><li>Priority pages get links from high-traffic pages that relate to them. Find those with Search Console: sort pages by clicks, then find the ones on related topics.</li><li>Navigation and footer links help, but a contextual link inside body text, next to relevant words, tells the reader and the engine more.</li></ul>
+<h2 id="writing-anchors">Writing anchors</h2>
+<ul><li>Describe the target page in a few natural words: &quot;freelance invoice template&quot;, &quot;how we price website projects&quot;.</li><li>Vary the wording across the site naturally. Do not force the exact keyword into every anchor.</li><li>Do not link the same target twice in one paragraph or link every mention.</li><li>Make the anchor make sense out of context; screen reader users often move through links on their own.</li></ul>
+<h2 id="output-the-link-list">Output: the link list</h2>
+<p>Deliver a sheet the user or an editor can work through:</p>
+<pre><code class="language-text">Source URL | Where on the page (section or sentence) | Anchor text | Target URL | Reason
+/blog/first-client-tips/ | paragraph on sending the first bill | freelance invoice template | /templates/invoice/ | priority page, only 2 internal links</code></pre>
+<p>Order the list by the value of the target page, then by the traffic of the source page.</p>
+<h2 id="checking-the-work">Checking the work</h2>
+<p>Crawl again after the links are added. Confirm orphan count is down, priority pages gained links, and no new broken links appeared. Watch impressions for the target pages over the following weeks. Internal links are rarely the only cause of a change, so report them as one factor.</p>
+<h2 id="before-editing-pages">Before editing pages</h2>
+<p>Adding links means editing live content and sometimes menus and templates. Share the link list and get the user's OK before making edits, especially sitewide changes to navigation or footers, which affect every page at once.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/seo-skills --skill internal-linking-plan</code></pre><p>Or copy the <code>skills/internal-linking-plan</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#what-you-need">What you need</a></li><li><a href="#audit-the-five-things-to-measure">Audit: the five things to measure</a></li><li><a href="#crawlable-links-only">Crawlable links only</a></li><li><a href="#plan-hubs-and-clusters">Plan: hubs and clusters</a></li><li><a href="#writing-anchors">Writing anchors</a></li><li><a href="#output-the-link-list">Output: the link list</a></li><li><a href="#checking-the-work">Checking the work</a></li><li><a href="#before-editing-pages">Before editing pages</a></li></ul></div>
+<div class="box"><h2>More SEO Skills</h2><ul><li><a href="../answer-ready-content/">Answer-Ready Content</a></li><li><a href="../content-brief-writing/">Content Brief Writing</a></li><li><a href="../content-refresh-plan/">Content Refresh Plan</a></li><li><a href="../keyword-cannibalization-fix/">Keyword Cannibalization Fix</a></li><li><a href="../keyword-page-mapping/">Keyword to Page Mapping</a></li><li><a href="../keyword-research/">Keyword Research</a></li><li><a href="../low-ctr-query-fixes/">Low CTR Query Fixes</a></li><li><a href="../on-page-seo-audit/">On-Page SEO Audit</a></li><li><a href="../page-indexing-fixes/">Page Indexing Fixes</a></li><li><a href="../search-console-performance-report/">Search Console Performance Report</a></li><li><a href="../serp-intent-analysis/">SERP Intent Analysis</a></li><li><a href="../structured-data-markup/">Structured Data Markup</a></li><li><a href="../title-tag-and-meta-description/">Title Tags and Meta Descriptions</a></li><li><a href="../traffic-drop-diagnosis/">Traffic Drop Diagnosis</a></li><li><a href="../url-change-redirect-plan/">URL Change and Redirect Plan</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://github.com/asimcreative/web-dev-skills">web-dev-skills</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

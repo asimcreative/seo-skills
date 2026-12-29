@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Structured Data Markup: free agent skill | SEO Skills</title>
+<meta name="description" content="Adds and checks schema.org structured data in JSON-LD for common page types such as Article, Product, Organization, BreadcrumbList and LocalBusiness,...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/seo-skills/skill/structured-data-markup/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SEO Skills">
+<meta property="og:title" content="Structured Data Markup: free agent skill | SEO Skills">
+<meta property="og:description" content="Adds and checks schema.org structured data in JSON-LD for common page types such as Article, Product, Organization, BreadcrumbList and LocalBusiness, matching what is visible on the page and the...">
+<meta property="og:url" content="https://asimcreative.github.io/seo-skills/skill/structured-data-markup/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314532d'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/seo-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Structured Data Markup","name":"Structured Data Markup","description":"Adds and checks schema.org structured data in JSON-LD for common page types such as Article, Product, Organization, BreadcrumbList and LocalBusiness, matching what is visible on the page and the search engine's current rich result rules. Use when someone asks to \"add schema markup\", \"JSON-LD for my product page\", \"structured data errors\", \"rich snippets\", \"review stars in Google\", or the Rich Results Test or Search Console reports an invalid item.","url":"https://asimcreative.github.io/seo-skills/skill/structured-data-markup/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"structured data markup, seo, keyword-research, on-page-seo, technical-seo, content-brief","isPartOf":{"@type":"CreativeWork","name":"SEO Skills","url":"https://asimcreative.github.io/seo-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/seo-skills/skill/structured-data-markup/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SEO Skills","item":"https://asimcreative.github.io/seo-skills/"},{"@type":"ListItem","position":2,"name":"Structured Data Markup","item":"https://asimcreative.github.io/seo-skills/skill/structured-data-markup/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">SEO Skills</a> / Structured Data Markup</nav>
+<h1>Structured Data Markup</h1>
+<p>Adds and checks schema.org structured data in JSON-LD for common page types such as Article, Product, Organization, BreadcrumbList and LocalBusiness, matching what is visible on the page and the search engine's current rich result rules. Use when someone asks to &quot;add schema markup&quot;, &quot;JSON-LD for my product page&quot;, &quot;structured data errors&quot;, &quot;rich snippets&quot;, &quot;review stars in Google&quot;, or the Rich Results Test or Search Console reports an invalid item.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/seo-skills/blob/main/skills/structured-data-markup/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 16 skills</a></div>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<article class="skill">
+<p>Structured data describes a page's content in a format machines read without guessing: this is a product, this is its price, this is the author. It can make a page eligible for rich results such as product details or breadcrumbs, and it helps the search engine understand entities. It does not guarantee any rich result, and it is not a ranking shortcut.</p>
+<h2 id="ground-rules">Ground rules</h2>
+<ul><li><strong>Mark up only what is visible on the page.</strong> A price, rating or FAQ in the markup that a visitor cannot see breaks the search engine's guidelines and can lead to a manual action.</li><li><strong>Use JSON-LD</strong> in a <code>script</code> tag where possible. Google recommends it, it is easy to maintain, and it does not tangle with the HTML.</li><li><strong>Rich result rules change.</strong> Which types get a special display, and for which sites, has changed several times. Some types (FAQ and HowTo among them) have been narrowed or retired for most sites. Before promising a rich result, check the current search gallery in the search engine's developer docs and tell the user what you found.</li><li><strong>Required and recommended properties</strong> come from the search engine's docs for each feature, not only from schema.org, which defines many more properties than any engine uses.</li></ul>
+<h2 id="order-of-work">Order of work</h2>
+<ol><li>Identify the page type and the one main entity: an article, a product, a business, a recipe, an event.</li><li>Check what markup exists already. Themes and plugins often output their own, and duplicates or conflicts are common. View the page source and run the Rich Results Test.</li><li>Choose the types and properties from the current docs.</li><li>Fill values from the page's real content, ideally from the same data the template uses, so markup and page never drift apart.</li><li>Validate: the Rich Results Test for features the search engine supports, and the Schema Markup Validator for general schema.org correctness.</li><li>Deploy to one page or template, inspect a live URL, then roll out.</li><li>Watch the Enhancements reports in Search Console for errors and warnings over the next weeks.</li></ol>
+<h2 id="example-article">Example: article</h2>
+<p>Replace every value with real data from the page.</p>
+<pre><code class="language-json">{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Article&quot;,
+  &quot;headline&quot;: &quot;How to Write a Freelance Invoice&quot;,
+  &quot;datePublished&quot;: &quot;2026-03-02&quot;,
+  &quot;dateModified&quot;: &quot;2026-06-18&quot;,
+  &quot;author&quot;: {
+    &quot;@type&quot;: &quot;Person&quot;,
+    &quot;name&quot;: &quot;Sara Example&quot;,
+    &quot;url&quot;: &quot;https://example.com/about/sara/&quot;
+  },
+  &quot;image&quot;: [&quot;https://example.com/images/invoice-guide.jpg&quot;],
+  &quot;publisher&quot;: {
+    &quot;@type&quot;: &quot;Organization&quot;,
+    &quot;name&quot;: &quot;Example Studio&quot;,
+    &quot;logo&quot;: { &quot;@type&quot;: &quot;ImageObject&quot;, &quot;url&quot;: &quot;https://example.com/logo.png&quot; }
+  }
+}</code></pre>
+<h2 id="example-product-with-an-offer">Example: product with an offer</h2>
+<pre><code class="language-json">{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Product&quot;,
+  &quot;name&quot;: &quot;Gooseneck Pour Over Kettle 1L&quot;,
+  &quot;image&quot;: [&quot;https://example.com/images/kettle.jpg&quot;],
+  &quot;description&quot;: &quot;Stainless steel kettle with a thin spout for controlled pouring.&quot;,
+  &quot;sku&quot;: &quot;KET-100&quot;,
+  &quot;brand&quot;: { &quot;@type&quot;: &quot;Brand&quot;, &quot;name&quot;: &quot;Example Brew&quot; },
+  &quot;offers&quot;: {
+    &quot;@type&quot;: &quot;Offer&quot;,
+    &quot;url&quot;: &quot;https://example.com/shop/kettle/&quot;,
+    &quot;priceCurrency&quot;: &quot;USD&quot;,
+    &quot;price&quot;: &quot;39.00&quot;,
+    &quot;availability&quot;: &quot;https://schema.org/InStock&quot;
+  }
+}</code></pre>
+<p>Add <code>aggregateRating</code> or <code>review</code> only when real reviews from customers are shown on the page. Ratings written by the business about itself are not eligible for review stars.</p>
+<h2 id="example-breadcrumbs">Example: breadcrumbs</h2>
+<pre><code class="language-json">{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;BreadcrumbList&quot;,
+  &quot;itemListElement&quot;: [
+    { &quot;@type&quot;: &quot;ListItem&quot;, &quot;position&quot;: 1, &quot;name&quot;: &quot;Shop&quot;, &quot;item&quot;: &quot;https://example.com/shop/&quot; },
+    { &quot;@type&quot;: &quot;ListItem&quot;, &quot;position&quot;: 2, &quot;name&quot;: &quot;Kettles&quot;, &quot;item&quot;: &quot;https://example.com/shop/kettles/&quot; },
+    { &quot;@type&quot;: &quot;ListItem&quot;, &quot;position&quot;: 3, &quot;name&quot;: &quot;Gooseneck Pour Over Kettle 1L&quot; }
+  ]
+}</code></pre>
+<h2 id="frequent-errors">Frequent errors</h2>
+<ul><li>Prices without a currency, dates that are not in ISO 8601 format, relative image URLs.</li><li>Markup left on a page after the product went out of stock or the event passed, still claiming otherwise.</li><li>Two plugins each adding Product or Organization markup with different values.</li><li>An Organization or LocalBusiness block copied onto every page with wrong details. Keep business details in one place and make sure they match what the site shows.</li><li>Treating a warning as an error. Warnings mean a recommended property is missing; the item can still be valid.</li></ul>
+<h2 id="change-control">Change control</h2>
+<p>Markup is usually added through a theme, plugin or template that affects many pages. Show the user the planned markup and where it will go, test on one page, and get approval before rolling it out. Do not add review, rating or price data the user has not confirmed is accurate and shown on the page.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/seo-skills --skill structured-data-markup</code></pre><p>Or copy the <code>skills/structured-data-markup</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#ground-rules">Ground rules</a></li><li><a href="#order-of-work">Order of work</a></li><li><a href="#example-article">Example: article</a></li><li><a href="#example-product-with-an-offer">Example: product with an offer</a></li><li><a href="#example-breadcrumbs">Example: breadcrumbs</a></li><li><a href="#frequent-errors">Frequent errors</a></li><li><a href="#change-control">Change control</a></li></ul></div>
+<div class="box"><h2>More SEO Skills</h2><ul><li><a href="../answer-ready-content/">Answer-Ready Content</a></li><li><a href="../content-brief-writing/">Content Brief Writing</a></li><li><a href="../content-refresh-plan/">Content Refresh Plan</a></li><li><a href="../internal-linking-plan/">Internal Linking Plan</a></li><li><a href="../keyword-cannibalization-fix/">Keyword Cannibalization Fix</a></li><li><a href="../keyword-page-mapping/">Keyword to Page Mapping</a></li><li><a href="../keyword-research/">Keyword Research</a></li><li><a href="../low-ctr-query-fixes/">Low CTR Query Fixes</a></li><li><a href="../on-page-seo-audit/">On-Page SEO Audit</a></li><li><a href="../page-indexing-fixes/">Page Indexing Fixes</a></li><li><a href="../search-console-performance-report/">Search Console Performance Report</a></li><li><a href="../serp-intent-analysis/">SERP Intent Analysis</a></li><li><a href="../title-tag-and-meta-description/">Title Tags and Meta Descriptions</a></li><li><a href="../traffic-drop-diagnosis/">Traffic Drop Diagnosis</a></li><li><a href="../url-change-redirect-plan/">URL Change and Redirect Plan</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://github.com/asimcreative/web-dev-skills">web-dev-skills</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>
