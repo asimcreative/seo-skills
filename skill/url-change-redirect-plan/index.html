@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>URL Change and Redirect Plan: free agent skill | SEO Skills</title>
+<meta name="description" content="Plans URL changes, redesigns and site migrations so search traffic survives, with a full old to new redirect map, one-hop 301s, updated links, canonicals and...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/seo-skills/skill/url-change-redirect-plan/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SEO Skills">
+<meta property="og:title" content="URL Change and Redirect Plan: free agent skill | SEO Skills">
+<meta property="og:description" content="Plans URL changes, redesigns and site migrations so search traffic survives, with a full old to new redirect map, one-hop 301s, updated links, canonicals and sitemaps, a launch checklist and a script...">
+<meta property="og:url" content="https://asimcreative.github.io/seo-skills/skill/url-change-redirect-plan/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314532d'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/seo-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"URL Change and Redirect Plan","name":"URL Change and Redirect Plan","description":"Plans URL changes, redesigns and site migrations so search traffic survives, with a full old to new redirect map, one-hop 301s, updated links, canonicals and sitemaps, a launch checklist and a script to test the redirects. Use when someone says \"we are changing our URLs\", \"site migration SEO\", \"moving to a new domain\", \"redesign without losing rankings\", \"redirect map\", \"301 redirects\", or traffic fell after a relaunch.","url":"https://asimcreative.github.io/seo-skills/skill/url-change-redirect-plan/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"url change redirect plan, seo, keyword-research, on-page-seo, technical-seo, content-brief","isPartOf":{"@type":"CreativeWork","name":"SEO Skills","url":"https://asimcreative.github.io/seo-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/seo-skills/skill/url-change-redirect-plan/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SEO Skills","item":"https://asimcreative.github.io/seo-skills/"},{"@type":"ListItem","position":2,"name":"URL Change and Redirect Plan","item":"https://asimcreative.github.io/seo-skills/skill/url-change-redirect-plan/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">SEO Skills</a> / URL Change and Redirect Plan</nav>
+<h1>URL Change and Redirect Plan</h1>
+<p>Plans URL changes, redesigns and site migrations so search traffic survives, with a full old to new redirect map, one-hop 301s, updated links, canonicals and sitemaps, a launch checklist and a script to test the redirects. Use when someone says &quot;we are changing our URLs&quot;, &quot;site migration SEO&quot;, &quot;moving to a new domain&quot;, &quot;redesign without losing rankings&quot;, &quot;redirect map&quot;, &quot;301 redirects&quot;, or traffic fell after a relaunch.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/seo-skills/blob/main/skills/url-change-redirect-plan/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 16 skills</a></div>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<article class="skill">
+<p>Changing URLs is one of the easiest ways to lose search traffic, and one of the most preventable. Every old URL carries links, bookmarks and history. A redirect tells browsers and search engines where that value went. A migration fails when old URLs are forgotten, redirected to the wrong place, or chained through several hops.</p>
+<h2 id="decide-whether-to-change-at-all">Decide whether to change at all</h2>
+<p>Ask the user why the URLs must change. Good reasons: a new domain, a new platform that cannot keep the old paths, a structure that truly confuses users. Weak reason: &quot;shorter URLs look nicer&quot; on a site that ranks well. If the gain is small, keep the URLs and avoid the risk.</p>
+<h2 id="inventory-every-old-url">Inventory every old URL</h2>
+<p>Missing URLs are the most common failure. Combine all of these and remove duplicates:</p>
+<ul><li>A full crawl of the current site.</li><li>The XML sitemaps.</li><li>Search Console Performance, Pages tab, 16 months (export via the API if there are many).</li><li>The analytics landing pages report for 12 months or more.</li><li>URLs with external links, from Search Console's Links report or a backlink tool.</li><li>Server logs, if available, for URLs crawlers and users still request.</li><li>Images and PDFs that get traffic.</li></ul>
+<h2 id="build-the-map">Build the map</h2>
+<p>One row per old URL, in a sheet:</p>
+<pre><code class="language-csv">old_url,new_url,type,notes
+https://example.com/services/web-design.html,https://example.com/web-design/,301,
+https://example.com/blog/2019/05/invoice-tips/,https://example.com/guides/freelance-invoice/,301,merged into new guide
+https://example.com/old-promo/,,410,expired offer with no replacement</code></pre>
+<p>Rules for the map:</p>
+<ul><li>Redirect each old URL to the <strong>most relevant</strong> new URL: the same content, or the closest replacement. Not everything to the home page; mass redirects to the home page are often treated like 404s.</li><li>Use a <strong>permanent</strong> redirect (301 or 308) for permanent moves. Use temporary ones (302, 307) only for real temporary moves.</li><li><strong>One hop.</strong> Old URL straight to the final URL. Update existing redirects from earlier moves so they also point straight to the final URL.</li><li>Keep query strings that matter (filters, tracking) in mind; decide whether they pass through.</li><li>Use pattern rules for big, regular sets, then test samples from every pattern.</li><li>Mark pages that are truly gone with no replacement as 404 or 410.</li></ul>
+<h2 id="launch-checklist">Launch checklist</h2>
+<p>Before launch, on staging:</p>
+<ol><li>Run the map through the redirect checker: <a href="https://github.com/asimcreative/seo-skills/blob/main/skills/url-change-redirect-plan/check-redirects.mjs">check-redirects.mjs</a>. It reads the map and reports for each row the status, hops and final URL.</li><li>Confirm new pages return 200, with self-referencing canonicals, the right titles, and no <code>noindex</code> left over from staging.</li><li>Update internal links, navigation, canonicals, hreflang (if used) and structured data to the new URLs directly.</li></ol>
+<p>On launch day:</p>
+<ol><li>Put the redirects live together with the new site.</li><li>Check robots.txt on the live site. A staging &quot;disallow all&quot; copied to production is a classic disaster.</li><li>Run the redirect checker against production.</li><li>Submit the new XML sitemap in Search Console. For a domain move, use the Change of Address tool in the old domain's property, after verifying both.</li><li>Inspect a sample of key URLs with URL Inspection.</li></ol>
+<p>After launch, for weeks:</p>
+<ul><li>Watch the Page indexing report and server logs for 404s from old URLs you missed; add redirects.</li><li>Compare clicks by page against the pre-launch baseline. Some fluctuation is normal for a few weeks.</li><li>Keep redirects in place for a long time. The search engine's site move guide advises at least a year, and longer is safer because external links and bookmarks keep sending visitors.</li><li>Ask owners of important external links to update them where practical.</li></ul>
+<h2 id="pitfalls">Pitfalls</h2>
+<ul><li>Redirect rules in two places (the server and a plugin) that fight each other and loop.</li><li>Trailing slash and case changes nobody mapped (<code>/Page</code> vs <code>/page/</code>).</li><li>HTTP to HTTPS plus old path to new path done as two hops. Combine them.</li><li>Removing the old domain or hosting before redirects have done their work.</li></ul>
+<h2 id="approval-and-safety">Approval and safety</h2>
+<p>Redirects and server configuration changes affect the whole site. Share the map, the server rules and the test results with the user, and only deploy after they approve. Run the checker only against sites the user owns or manages, at a gentle rate, and back up server config files before editing them.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/seo-skills --skill url-change-redirect-plan</code></pre><p>Or copy the <code>skills/url-change-redirect-plan</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#decide-whether-to-change-at-all">Decide whether to change at all</a></li><li><a href="#inventory-every-old-url">Inventory every old URL</a></li><li><a href="#build-the-map">Build the map</a></li><li><a href="#launch-checklist">Launch checklist</a></li><li><a href="#pitfalls">Pitfalls</a></li><li><a href="#approval-and-safety">Approval and safety</a></li></ul></div>
+<div class="box"><h2>More SEO Skills</h2><ul><li><a href="../answer-ready-content/">Answer-Ready Content</a></li><li><a href="../content-brief-writing/">Content Brief Writing</a></li><li><a href="../content-refresh-plan/">Content Refresh Plan</a></li><li><a href="../internal-linking-plan/">Internal Linking Plan</a></li><li><a href="../keyword-cannibalization-fix/">Keyword Cannibalization Fix</a></li><li><a href="../keyword-page-mapping/">Keyword to Page Mapping</a></li><li><a href="../keyword-research/">Keyword Research</a></li><li><a href="../low-ctr-query-fixes/">Low CTR Query Fixes</a></li><li><a href="../on-page-seo-audit/">On-Page SEO Audit</a></li><li><a href="../page-indexing-fixes/">Page Indexing Fixes</a></li><li><a href="../search-console-performance-report/">Search Console Performance Report</a></li><li><a href="../serp-intent-analysis/">SERP Intent Analysis</a></li><li><a href="../structured-data-markup/">Structured Data Markup</a></li><li><a href="../title-tag-and-meta-description/">Title Tags and Meta Descriptions</a></li><li><a href="../traffic-drop-diagnosis/">Traffic Drop Diagnosis</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://github.com/asimcreative/web-dev-skills">web-dev-skills</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

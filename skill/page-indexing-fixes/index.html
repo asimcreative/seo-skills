@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page Indexing Fixes: free agent skill | SEO Skills</title>
+<meta name="description" content="Reads the Search Console Page indexing report and URL Inspection tool, explains each &quot;not indexed&quot; reason in plain words, decides which ones are a real...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/seo-skills/skill/page-indexing-fixes/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SEO Skills">
+<meta property="og:title" content="Page Indexing Fixes: free agent skill | SEO Skills">
+<meta property="og:description" content="Reads the Search Console Page indexing report and URL Inspection tool, explains each &quot;not indexed&quot; reason in plain words, decides which ones are a real problem, and fixes the causes such as noindex,...">
+<meta property="og:url" content="https://asimcreative.github.io/seo-skills/skill/page-indexing-fixes/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314532d'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/seo-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Page Indexing Fixes","name":"Page Indexing Fixes","description":"Reads the Search Console Page indexing report and URL Inspection tool, explains each \"not indexed\" reason in plain words, decides which ones are a real problem, and fixes the causes such as noindex, robots blocks, canonical conflicts, soft 404s and thin duplicate pages. Use when someone asks \"why is my page not indexed\", \"crawled currently not indexed\", \"discovered currently not indexed\", \"duplicate without user-selected canonical\", \"page not showing on Google\", or pages are missing from search.","url":"https://asimcreative.github.io/seo-skills/skill/page-indexing-fixes/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"page indexing fixes, seo, keyword-research, on-page-seo, technical-seo, content-brief","isPartOf":{"@type":"CreativeWork","name":"SEO Skills","url":"https://asimcreative.github.io/seo-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/seo-skills/skill/page-indexing-fixes/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"SEO Skills","item":"https://asimcreative.github.io/seo-skills/"},{"@type":"ListItem","position":2,"name":"Page Indexing Fixes","item":"https://asimcreative.github.io/seo-skills/skill/page-indexing-fixes/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">SEO Skills</a> / Page Indexing Fixes</nav>
+<h1>Page Indexing Fixes</h1>
+<p>Reads the Search Console Page indexing report and URL Inspection tool, explains each &quot;not indexed&quot; reason in plain words, decides which ones are a real problem, and fixes the causes such as noindex, robots blocks, canonical conflicts, soft 404s and thin duplicate pages. Use when someone asks &quot;why is my page not indexed&quot;, &quot;crawled currently not indexed&quot;, &quot;discovered currently not indexed&quot;, &quot;duplicate without user-selected canonical&quot;, &quot;page not showing on Google&quot;, or pages are missing from search.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/seo-skills/blob/main/skills/page-indexing-fixes/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 16 skills</a></div>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<article class="skill">
+<p>Every site has pages that are not indexed, and most of them should not be: redirects, filtered URLs, old pages, duplicates. The skill is to find the pages that should be indexed but are not, understand the reason the search engine gives, and fix the cause rather than pressing &quot;Request indexing&quot; again and again.</p>
+<h2 id="start-with-the-right-pages">Start with the right pages</h2>
+<ol><li>Make a list of URLs that must be indexed: money pages, key guides, new posts. Ideally this is the XML sitemap.</li><li>In the Page indexing report, filter to the submitted sitemap. That shows the status of the pages the site says matter, instead of every URL the crawler ever found.</li><li>For each &quot;not indexed&quot; reason, open the example URLs and check whether they belong in the must-index list. If none do, the reason is not a problem.</li></ol>
+<h2 id="the-reasons-what-they-mean-what-to-do">The reasons, what they mean, what to do</h2>
+<p>Wording in the report changes over time; match by meaning if a label differs.</p>
+<div class="table"><table><thead><tr><th>Reason</th><th>Plain meaning</th><th>Usual fix if the page should be indexed</th></tr></thead><tbody><tr><td>Excluded by noindex tag</td><td>The page or its headers say do not index</td><td>Remove the noindex from the template, plugin setting or header</td></tr><tr><td>Blocked by robots.txt</td><td>Crawling is not allowed</td><td>Allow the path in robots.txt. A blocked page can still appear without content if linked, so use noindex, not robots, to keep a page out</td></tr><tr><td>Page with redirect</td><td>The URL redirects elsewhere</td><td>Normal. Link and list the final URL instead</td></tr><tr><td>Not found (404)</td><td>The URL returns 404</td><td>Fine if the page is truly gone. If it moved, redirect it</td></tr><tr><td>Soft 404</td><td>Returns 200 but looks empty or like an error</td><td>Add real content, or return a proper 404 or redirect</td></tr><tr><td>Server error (5xx)</td><td>The server failed when crawled</td><td>Check logs, hosting limits, firewall rules that block crawlers</td></tr><tr><td>Alternate page with proper canonical tag</td><td>A duplicate correctly points to another page</td><td>Normal, nothing to fix</td></tr><tr><td>Duplicate without user-selected canonical</td><td>The engine sees duplicates and none is marked</td><td>Add a canonical to the main version, cut duplicate URLs at the source</td></tr><tr><td>Duplicate, Google chose different canonical than user</td><td>Your canonical was not accepted</td><td>Make signals agree: internal links, sitemap, redirects and canonical all point to one URL; make the pages less alike if they are distinct</td></tr><tr><td>Crawled, currently not indexed</td><td>Crawled, judged not worth indexing for now</td><td>Improve the page's value and uniqueness, add internal links; thin or near-duplicate pages often sit here</td></tr><tr><td>Discovered, currently not indexed</td><td>Known but not crawled yet</td><td>Often a crawl priority issue: weak internal links, too many low-value URLs, slow server</td></tr></tbody></table></div>
+<h2 id="checking-one-url-properly">Checking one URL properly</h2>
+<p>Use URL Inspection:</p>
+<ol><li>Look at &quot;URL is on Google&quot; or not, then at the details: the referring sitemap, last crawl, crawl allowed, indexing allowed, user-declared canonical and the engine-selected canonical.</li><li>Run &quot;Test live URL&quot; to see the current version, and view the rendered HTML and screenshot. Main content missing from the rendered HTML means a rendering problem.</li><li>After fixing, use &quot;Request indexing&quot; once. Repeating it does not help.</li></ol>
+<p>For a whole reason group, fix the cause, then click &quot;Validate fix&quot; in the report. Validation can take a while; it rechecks the examples.</p>
+<h2 id="quality-reasons-are-not-technical-bugs">Quality reasons are not technical bugs</h2>
+<p>&quot;Crawled, currently not indexed&quot; on large numbers of pages is usually a signal that the site has many pages with little unique value: tag pages, near-identical location pages, product variants, auto-generated text. Fixes are editorial:</p>
+<ul><li>Merge or remove weak pages, and stop generating them.</li><li>Make the remaining pages clearly different and useful.</li><li>Link important pages from strong pages.</li></ul>
+<p>Do not expect every page of a large site to be indexed. Focus on the ones that matter.</p>
+<h2 id="robots-txt-and-noindex-the-classic-mix-up">Robots.txt and noindex: the classic mix-up</h2>
+<p>If you want a page out of the index, it must be crawlable so the engine can see the noindex. Blocking it in robots.txt as well hides the noindex, and the URL can stay listed. The order is: add noindex, wait until it drops out, then block crawling only if there is a crawl load reason.</p>
+<h2 id="proof-of-the-fix">Proof of the fix</h2>
+<p>Write down for each fixed group: the reason, the count of affected must-index URLs, the cause, the change made and the date. Recheck the report and a sample of URLs with URL Inspection after a few weeks.</p>
+<h2 id="ask-first">Ask first</h2>
+<p>Changing robots.txt, meta robots tags, canonicals, redirects or sitemaps can remove many pages from search at once if done wrong. Explain the planned change and its reach (how many URLs, which templates) and get the user's go ahead before editing. Test on a few URLs before rolling out sitewide where possible.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/seo-skills --skill page-indexing-fixes</code></pre><p>Or copy the <code>skills/page-indexing-fixes</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#start-with-the-right-pages">Start with the right pages</a></li><li><a href="#the-reasons-what-they-mean-what-to-do">The reasons, what they mean, what to do</a></li><li><a href="#checking-one-url-properly">Checking one URL properly</a></li><li><a href="#quality-reasons-are-not-technical-bugs">Quality reasons are not technical bugs</a></li><li><a href="#robots-txt-and-noindex-the-classic-mix-up">Robots.txt and noindex: the classic mix-up</a></li><li><a href="#proof-of-the-fix">Proof of the fix</a></li><li><a href="#ask-first">Ask first</a></li></ul></div>
+<div class="box"><h2>More SEO Skills</h2><ul><li><a href="../answer-ready-content/">Answer-Ready Content</a></li><li><a href="../content-brief-writing/">Content Brief Writing</a></li><li><a href="../content-refresh-plan/">Content Refresh Plan</a></li><li><a href="../internal-linking-plan/">Internal Linking Plan</a></li><li><a href="../keyword-cannibalization-fix/">Keyword Cannibalization Fix</a></li><li><a href="../keyword-page-mapping/">Keyword to Page Mapping</a></li><li><a href="../keyword-research/">Keyword Research</a></li><li><a href="../low-ctr-query-fixes/">Low CTR Query Fixes</a></li><li><a href="../on-page-seo-audit/">On-Page SEO Audit</a></li><li><a href="../search-console-performance-report/">Search Console Performance Report</a></li><li><a href="../serp-intent-analysis/">SERP Intent Analysis</a></li><li><a href="../structured-data-markup/">Structured Data Markup</a></li><li><a href="../title-tag-and-meta-description/">Title Tags and Meta Descriptions</a></li><li><a href="../traffic-drop-diagnosis/">Traffic Drop Diagnosis</a></li><li><a href="../url-change-redirect-plan/">URL Change and Redirect Plan</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://github.com/asimcreative/web-dev-skills">web-dev-skills</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>
