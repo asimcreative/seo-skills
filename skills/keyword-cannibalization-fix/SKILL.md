@@ -1,10 +1,10 @@
 ---
 name: keyword-cannibalization-fix
-description: Finds pages on one site that compete for the same search and fixes it by merging, redirecting, re-targeting or linking, with proof from Search Console before and after. Use when someone says "two of my pages rank for the same keyword", "my ranking keeps swapping between pages", "keyword cannibalization", "duplicate blog posts on the same topic", or rankings for a term bounce up and down for no clear reason.
+description: Finds pages on one site that compete for the same search and fixes it by merging, redirecting, re-targeting, canonicals or internal links, with proof from Search Console before and after. Use when someone says "two of my pages rank for the same keyword", "my ranking keeps swapping between pages", "keyword cannibalization", "how to check keyword cannibalization in Search Console", "duplicate blog posts on the same topic", or rankings for a term bounce up and down for no clear reason.
 license: MIT
 ---
 
-# Keyword Cannibalization Fix
+# Find and Fix Keyword Cannibalization
 
 Cannibalization is when several pages of the same site target the same need, and the search engine keeps switching which one to show, or shows none of them well. Not every overlap is a problem. Two pages showing for one query is fine when they serve different intents, or when the site holds two strong positions. The fix is only needed when the overlap costs clicks.
 

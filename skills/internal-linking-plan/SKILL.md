@@ -1,10 +1,10 @@
 ---
 name: internal-linking-plan
-description: Plans and audits the links between pages on one site so important pages get found, crawled and understood, covering hub pages, orphan pages, anchor text, click depth and a list of links to add. Use when someone asks for "internal linking", "which pages should I link to", "orphan pages", "anchor text for internal links", "topic clusters" or "pillar pages", or a new page gets no impressions because nothing links to it.
+description: Plans and audits the links between pages on one site so important pages get found, crawled and understood, covering hub and pillar pages, orphan pages, anchor text, click depth, broken internal links and a list of links to add. Use when someone asks for an "internal linking strategy", "which pages should I link to", "find orphan pages", "anchor text for internal links", "topic clusters", "pillar pages", or a new page gets no impressions because nothing links to it.
 license: MIT
 ---
 
-# Internal Linking Plan
+# Internal Linking Plan and Orphan Page Audit
 
 Internal links are how visitors and crawlers move through a site. They tell the search engine which pages the site considers important and what each page is about, through the anchor text. They are one of the few ranking inputs the site owner fully controls, and they are often neglected after a site grows past a few dozen pages.
 

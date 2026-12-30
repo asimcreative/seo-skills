@@ -1,7 +1,7 @@
 {
   "name": "seo-skills",
   "version": "1.0.0",
-  "description": "Keyword research, on-page fixes, content briefs, internal links and reading Search Console. 16 skills.",
+  "description": "Keyword research, on-page SEO audits, content briefs, internal linking, indexing fixes and Google Search Console. 16 skills.",
   "author": {
     "name": "Muhammad Asim Saleem",
     "url": "https://www.asimsaleem.dev"
@@ -16,7 +16,7 @@
     "codex",
     "skills",
     "seo",
-    "keyword-research",
-    "on-page-seo"
+    "seo-audit",
+    "keyword-research"
   ]
 }

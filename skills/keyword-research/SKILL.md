@@ -1,10 +1,10 @@
 ---
 name: keyword-research
-description: Builds a keyword list for a site or a topic, from seed terms to a short, ranked list of targets, with search intent, a realistic difficulty read and a reason for each pick. Use when someone asks for keyword research, "what should I rank for", "find keywords for my blog", "keyword ideas for my service", long-tail keywords, or wants to know which search terms are worth writing a page for.
+description: Builds a keyword list for a site or a topic, from seed terms to a short, ranked list of targets, with search intent, a realistic difficulty read from the live results and a reason for each pick, using free tools first. Use when someone asks "how to do keyword research", "what keywords should I rank for", "find keywords for my blog", "keyword ideas for my service", "free keyword research", long-tail or low-competition keywords, or which search terms are worth writing a page for.
 license: MIT
 ---
 
-# Keyword Research
+# Keyword Research for SEO: Find Keywords You Can Rank For
 
 Keyword research is choosing the searches a site can realistically win and that bring people who matter to the business. The output is not a long export from a tool. It is a short list of targets, each with an intent, a page type and a reason, that the user can act on this month.
 
@@ -15,7 +15,7 @@ Ask these before you open any tool. The answers change which keywords are good.
 - What does the site sell or offer, and what does a good visitor do (buy, book, sign up, read and come back)?
 - Which country, language and city, if any? Volumes and results differ a lot between markets.
 - How strong is the site today? Ask for its age, how many pages rank, and whether it has Search Console access. A new site and a ten-year-old site need different lists.
-- Which keyword tools does the user have? Free options include Search Console, the search engine's own autocomplete and "People also ask" boxes, and keyword planners from ad platforms. Paid tools add volume and difficulty estimates.
+- Which keyword tools does the user have? Free options include Search Console, the search engine's own autocomplete and "People also ask" boxes, and keyword planners from ad platforms. Ad-platform planners usually need an ad account and may show only wide volume ranges when no campaign is running. Paid tools add volume and difficulty estimates, each built its own way.
 - Who are the three competitors they lose to most often in search? Not the biggest brands in the field: the sites that show up for their terms.
 
 ## Order of work

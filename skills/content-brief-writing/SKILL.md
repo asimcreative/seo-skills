@@ -1,10 +1,10 @@
 ---
 name: content-brief-writing
-description: Writes an SEO content brief that a writer can follow without guessing, with the target query and intent, the angle that can beat what ranks, an outline, questions to answer, sources, internal links and a definition of done. Use when someone asks for a "content brief", "SEO brief for a writer", "blog post outline for a keyword", "article plan", or is about to hand a keyword to a freelance writer or a team.
+description: Writes an SEO content brief a writer can follow without guessing, with the target keyword and search intent, the angle that can beat what ranks, an H2 outline, questions to answer, sources, internal links, length reasoning and a definition of done. Use when someone asks for a "content brief", "SEO brief template", "blog post outline for a keyword", "article brief for a freelance writer", "content outline", or is about to hand a keyword to a writer or a team.
 license: MIT
 ---
 
-# Content Brief Writing
+# How to Write an SEO Content Brief for Writers
 
 A brief turns keyword research into instructions for one piece of content. A weak brief gives a keyword and a word count, and the writer produces the same article that already exists ten times. A strong brief says who the reader is, what they need, what the page must do better than the current results, and how everyone will know the draft is done.
 

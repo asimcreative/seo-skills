@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// Tests a redirect map. Each row: old_url,new_url[,type]. Reports status, hop count and the final URL.
+// Tests a redirect map. Each row: old_url,new_url[,type]. type is 301 (default), 308, 302, 307, 404 or 410.
+// Reports status, hop count and the final URL.
 // Usage: node check-redirects.mjs redirect-map.csv [delayMs=500]
 // Plain CSV: keep commas out of the notes column. Only run this against sites you own or manage.
 import { readFileSync } from 'node:fs';
@@ -50,7 +51,9 @@ for (const [oldUrl, newUrl, type = ''] of rows) {
   if (wantsGone) {
     if (![404, 410].includes(first)) issues.push(`expected ${type} (or another gone status), got ${first}`);
   } else {
-    if (![301, 308].includes(first)) issues.push(`first response ${first}, expected 301 or 308`);
+    const temporary = ['302', '307'].includes(type);
+    const allowed = temporary ? [302, 307] : [301, 308];
+    if (!allowed.includes(first)) issues.push(`first response ${first}, expected ${allowed.join(' or ')}`);
     if (redirects > 1) issues.push(`${redirects} hops, expected 1`);
     if (newUrl && strip(last.url) !== strip(newUrl)) issues.push(`ends at ${last.url}, expected ${newUrl}`);
     if (last.status !== 200) issues.push(`final status ${last.status}`);

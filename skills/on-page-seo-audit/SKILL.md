@@ -1,10 +1,10 @@
 ---
 name: on-page-seo-audit
-description: Audits one page against its target keyword and gives a prioritised fix list covering indexability, title and headings, content depth, intent match, images, internal links, structured data and page experience. Use when someone asks for an "on-page SEO audit", "check my page SEO", "why is this page not ranking", "optimise this blog post", "SEO checklist for a page", or pastes a URL and wants to know what to fix first.
+description: Audits one page against its target keyword and gives a prioritised fix list covering indexability, title and headings, intent match, content quality, images, internal links, structured data and page experience. Use when someone asks for an "on-page SEO audit", "check my page SEO", "on-page SEO checklist", "why is this page not ranking", "optimize this blog post for SEO", or pastes a URL and wants to know what to fix first.
 license: MIT
 ---
 
-# On-Page SEO Audit
+# On-Page SEO Audit Checklist for One Page
 
 An on-page audit looks at one URL and asks: can the search engine find and read it, does it clearly answer the search it targets, and is it the best answer a visitor could get? The result is a short list of fixes in order of impact, not a score out of 100.
 

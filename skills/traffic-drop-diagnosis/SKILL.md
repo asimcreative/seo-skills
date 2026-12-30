@@ -1,10 +1,10 @@
 ---
 name: traffic-drop-diagnosis
-description: Works out why organic search traffic fell, step by step, separating tracking errors, seasonality, technical breakage, indexing loss, algorithm updates, results page changes and lost rankings, then writes a recovery plan. Use when someone says "my organic traffic dropped", "SEO traffic down", "lost rankings overnight", "was I hit by a Google update", "clicks fell in Search Console", or panics after a site migration or redesign.
+description: Works out why organic search traffic fell, step by step, separating tracking errors, seasonality, technical breakage, indexing loss, algorithm updates, results page changes and lost rankings, then writes a recovery plan. Use when someone says "my organic traffic dropped", "why did my Google traffic drop", "SEO traffic down", "lost rankings overnight", "was I hit by a Google update", "clicks fell in Search Console", or panics after a site migration or redesign.
 license: MIT
 ---
 
-# Traffic Drop Diagnosis
+# Diagnose a Sudden Drop in Organic Search Traffic
 
 A traffic drop has a cause, and most causes leave a fingerprint in the data. The order of checks matters: the cheapest and most common causes come first, and many "SEO disasters" turn out to be a broken analytics tag or a normal holiday dip. Stay calm, collect evidence, and do not change the site until the cause is clear.
 

@@ -1,10 +1,10 @@
 ---
 name: content-refresh-plan
-description: Finds older pages that are losing clicks or never reached their potential, decides whether to update, merge, redirect or leave each one, and writes the update plan with a way to measure it. Use when someone asks "which old blog posts should I update", "my traffic is decaying", "content refresh", "content pruning", "should I delete old posts", or wants to get more from existing content before writing new pages.
+description: Finds older pages that are losing clicks or never reached their potential in Search Console, decides whether to update, merge, redirect or leave each one, and writes the update plan with a way to measure it. Use when someone asks "which old blog posts should I update", "content decay", "my old posts are losing traffic", "content refresh", "content pruning", "should I delete old blog posts for SEO", or wants more from existing content before writing new pages.
 license: MIT
 ---
 
-# Content Refresh Plan
+# Content Refresh Plan: Update, Merge or Prune Old Blog Posts
 
 Updating a page that already has some search visibility is often faster than ranking a new one. The work is in choosing the right pages and making changes that matter to readers, not changing a date and a few words. This skill covers the selection, the decision for each page, and the follow-up.
 
