@@ -1,10 +1,10 @@
 ---
 name: search-console-performance-report
-description: Reads the Google Search Console Performance report correctly and turns it into a short monthly SEO report, explaining clicks, impressions, CTR and average position, filters, comparisons, regex, brand versus non-brand, and the data's known gaps. Use when someone asks "how do I read Search Console", "what does average position mean", "make an SEO report from GSC", "why do my query totals not add up", or wants a monthly search performance summary.
+description: Reads the Google Search Console Performance report correctly and turns it into a short monthly SEO report, explaining clicks, impressions, CTR and average position, filters, date comparisons, regex, brand versus non-brand, and the data's known gaps. Use when someone asks "how do I read Google Search Console", "what does average position mean", "make an SEO report from GSC", "why do my query totals not add up", "Search Console regex for non-brand", or wants a monthly search performance summary.
 license: MIT
 ---
 
-# Search Console Performance Report
+# How to Read the Google Search Console Performance Report
 
 The Performance report is the closest thing to ground truth about how a site appears in a search engine's results. It is also easy to misread. This skill explains what each number really measures, how to slice it, and how to write a report a business owner can act on.
 
@@ -16,8 +16,8 @@ The Performance report is the closest thing to ground truth about how a site app
 
 ## What the four numbers mean
 
-- **Clicks:** clicks from a search result that took the user to the site. Clicks on some result features may count differently; check the help page for a specific feature.
-- **Impressions:** how often a link to the site was shown in results the user could see. A result on page two only counts if the user went to page two.
+- **Clicks:** clicks on a search result that took the user to a page outside the search engine. A click that starts a new search inside the results page does not count. Some features count differently; check the help page for the feature in question.
+- **Impressions:** how often a link to the site appeared on a page of results the user loaded. For normal results the user does not need to scroll down to it for it to count, but a result on page two only counts if the user opened page two. Carousels and some other features have their own rules.
 - **CTR:** clicks divided by impressions.
 - **Average position:** the average of the site's topmost position each time it appeared. It is not a rank tracker. A page shown at position 3 for one query and 40 for another averages to a number that describes neither.
 

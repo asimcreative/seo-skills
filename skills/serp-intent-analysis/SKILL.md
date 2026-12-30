@@ -1,10 +1,10 @@
 ---
 name: serp-intent-analysis
-description: Reads a live search results page to work out what the searcher wants and what kind of page can rank, covering intent type, page format, content angle and the features on the page such as maps, videos and question boxes. Use when someone asks "what is the search intent", "why does my page not rank for this keyword", "should this be a blog post or a product page", wants a SERP analysis, or is about to write a page for a new keyword.
+description: Reads a live search results page to work out what the searcher wants and what kind of page can rank, covering intent type, page format, content angle, competitor strength and features such as maps, videos, question boxes and AI summaries. Use when someone asks "what is the search intent of this keyword", "SERP analysis", "why does my page not rank for this keyword", "should this be a blog post or a product page", or is about to write a page for a new keyword.
 license: MIT
 ---
 
-# SERP Intent Analysis
+# Search Intent and SERP Analysis for a Keyword
 
 The results page is the search engine telling you which answers people chose. Before writing or rewriting a page for a keyword, read that page carefully. A great article will not rank for a term where every result is a product category page, and the reverse is also true.
 

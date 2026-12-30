@@ -1,10 +1,10 @@
 ---
 name: url-change-redirect-plan
-description: Plans URL changes, redesigns and site migrations so search traffic survives, with a full old to new redirect map, one-hop 301s, updated links, canonicals and sitemaps, a launch checklist and a script to test the redirects. Use when someone says "we are changing our URLs", "site migration SEO", "moving to a new domain", "redesign without losing rankings", "redirect map", "301 redirects", or traffic fell after a relaunch.
+description: Plans URL changes, redesigns and site migrations so search traffic survives, with a full old to new redirect map, one-hop 301s, updated links, canonicals and sitemaps, a launch checklist and a script that tests the redirects. Use when someone says "we are changing our URLs", "site migration SEO checklist", "moving to a new domain", "redesign without losing rankings", "redirect map", "301 redirects", or traffic fell after a relaunch.
 license: MIT
 ---
 
-# URL Change and Redirect Plan
+# Site Migration and 301 Redirect Plan Without Losing Rankings
 
 Changing URLs is one of the easiest ways to lose search traffic, and one of the most preventable. Every old URL carries links, bookmarks and history. A redirect tells browsers and search engines where that value went. A migration fails when old URLs are forgotten, redirected to the wrong place, or chained through several hops.
 
@@ -48,7 +48,7 @@ Rules for the map:
 
 Before launch, on staging:
 
-1. Run the map through the redirect checker: [check-redirects.mjs](check-redirects.mjs). It reads the map and reports for each row the status, hops and final URL.
+1. Run the map through the redirect checker: [check-redirects.mjs](check-redirects.mjs), for example `node check-redirects.mjs redirect-map.csv 500` (the last number is the pause between requests in milliseconds). It reads the map and reports for each row the status, hops and final URL. The type column accepts 301 (the default), 308, 302, 307, 404 or 410, and the script fails a row whose first response does not match. Keep commas out of the notes column, since it reads plain CSV. On staging behind a login, run it from a machine that can reach staging, or test a sample by hand.
 2. Confirm new pages return 200, with self-referencing canonicals, the right titles, and no `noindex` left over from staging.
 3. Update internal links, navigation, canonicals, hreflang (if used) and structured data to the new URLs directly.
 

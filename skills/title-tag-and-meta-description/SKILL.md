@@ -1,10 +1,10 @@
 ---
 name: title-tag-and-meta-description
-description: Writes and rewrites title tags and meta descriptions that match the search, read well when cut short, and earn the click, with options to test against Search Console data. Use when someone asks to "write a meta title", "improve my title tags", "write meta descriptions", "my titles are too long", "Google changed my title", or wants better click-through from search results for a page or a batch of pages.
+description: Writes and rewrites title tags and meta descriptions that match the search, read well when cut short, and earn the click, for one page or a batch, with a way to test the change against Search Console data. Use when someone asks to "write a meta title", "improve my title tags", "write meta descriptions", "how long should a title tag be", "my titles are too long", "Google rewrote my title", or wants better click-through from search results.
 license: MIT
 ---
 
-# Title Tags and Meta Descriptions
+# Write SEO Title Tags and Meta Descriptions
 
 The title tag is the strongest on-page hint of what a page is about, and it is usually the blue link people read in the results. The meta description does not help ranking directly, but when the search engine uses it as the snippet it can win or lose the click. Write both for a person scanning ten results in a few seconds.
 

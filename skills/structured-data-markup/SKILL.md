@@ -1,10 +1,10 @@
 ---
 name: structured-data-markup
-description: Adds and checks schema.org structured data in JSON-LD for common page types such as Article, Product, Organization, BreadcrumbList and LocalBusiness, matching what is visible on the page and the search engine's current rich result rules. Use when someone asks to "add schema markup", "JSON-LD for my product page", "structured data errors", "rich snippets", "review stars in Google", or the Rich Results Test or Search Console reports an invalid item.
+description: Adds and checks schema.org structured data in JSON-LD for common page types such as Article, Product, Organization, BreadcrumbList and LocalBusiness, matching what is visible on the page and the search engine's current rich result rules, then validates it. Use when someone asks to "add schema markup", "JSON-LD for my product page", "fix structured data errors in Search Console", "rich snippets", "review stars in Google", or the Rich Results Test reports an invalid item.
 license: MIT
 ---
 
-# Structured Data Markup
+# Schema Markup and JSON-LD Structured Data for SEO
 
 Structured data describes a page's content in a format machines read without guessing: this is a product, this is its price, this is the author. It can make a page eligible for rich results such as product details or breadcrumbs, and it helps the search engine understand entities. It does not guarantee any rich result, and it is not a ranking shortcut.
 
@@ -71,7 +71,7 @@ Replace every value with real data from the page.
 }
 ```
 
-Add `aggregateRating` or `review` only when real reviews from customers are shown on the page. Ratings written by the business about itself are not eligible for review stars.
+Add `aggregateRating` or `review` only when real reviews from customers are shown on the page, and keep the numbers in the markup equal to the numbers shown. Google's review snippet rules exclude self-serving reviews, meaning reviews a business publishes about itself in LocalBusiness or Organization markup, including reviews it collected and embedded on its own site; check the current review snippet guidelines before adding stars.
 
 ## Example: breadcrumbs
 

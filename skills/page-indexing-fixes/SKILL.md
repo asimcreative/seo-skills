@@ -1,10 +1,10 @@
 ---
 name: page-indexing-fixes
-description: Reads the Search Console Page indexing report and URL Inspection tool, explains each "not indexed" reason in plain words, decides which ones are a real problem, and fixes the causes such as noindex, robots blocks, canonical conflicts, soft 404s and thin duplicate pages. Use when someone asks "why is my page not indexed", "crawled currently not indexed", "discovered currently not indexed", "duplicate without user-selected canonical", "page not showing on Google", or pages are missing from search.
+description: Reads the Search Console Page indexing report and URL Inspection tool, explains each not indexed reason in plain words, decides which ones are a real problem, and fixes causes such as noindex, robots.txt blocks, canonical conflicts, soft 404s, server errors and thin duplicate pages. Use when someone asks "why is my page not indexed", "crawled currently not indexed", "discovered currently not indexed", "duplicate without user-selected canonical", "page not showing on Google", or pages are missing from search.
 license: MIT
 ---
 
-# Page Indexing Fixes
+# Fix Pages Not Indexed in Google Search Console
 
 Every site has pages that are not indexed, and most of them should not be: redirects, filtered URLs, old pages, duplicates. The skill is to find the pages that should be indexed but are not, understand the reason the search engine gives, and fix the cause rather than pressing "Request indexing" again and again.
 
@@ -26,11 +26,14 @@ Wording in the report changes over time; match by meaning if a label differs.
 | Not found (404) | The URL returns 404 | Fine if the page is truly gone. If it moved, redirect it |
 | Soft 404 | Returns 200 but looks empty or like an error | Add real content, or return a proper 404 or redirect |
 | Server error (5xx) | The server failed when crawled | Check logs, hosting limits, firewall rules that block crawlers |
+| Redirect error | The redirect is broken: a loop, a chain that is too long, or a redirect to a bad or empty URL | Point the URL in one hop to a working final page |
+| Blocked due to unauthorized request (401) or access forbidden (403) | The crawler was asked to log in or was refused | Remove the login or firewall rule for public pages; private pages are right to stay out |
 | Alternate page with proper canonical tag | A duplicate correctly points to another page | Normal, nothing to fix |
 | Duplicate without user-selected canonical | The engine sees duplicates and none is marked | Add a canonical to the main version, cut duplicate URLs at the source |
 | Duplicate, Google chose different canonical than user | Your canonical was not accepted | Make signals agree: internal links, sitemap, redirects and canonical all point to one URL; make the pages less alike if they are distinct |
 | Crawled, currently not indexed | Crawled, judged not worth indexing for now | Improve the page's value and uniqueness, add internal links; thin or near-duplicate pages often sit here |
 | Discovered, currently not indexed | Known but not crawled yet | Often a crawl priority issue: weak internal links, too many low-value URLs, slow server |
+| Indexed, though blocked by robots.txt | Indexed from links alone; the engine cannot read the page | If it should be indexed, allow crawling. If it should be out, allow crawling and add noindex |
 
 ## Checking one URL properly
 

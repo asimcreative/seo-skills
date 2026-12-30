@@ -1,10 +1,10 @@
 ---
 name: low-ctr-query-fixes
-description: Finds queries and pages that get many impressions but few clicks for their position, works out why from the live results page, and rewrites titles, snippets or content to win more clicks, with a fair before and after test. Use when someone asks "high impressions low clicks", "low CTR in Search Console", "improve click-through rate", "my page ranks but nobody clicks", or wants quick SEO wins from existing rankings.
+description: Finds queries and pages that get many impressions but few clicks for their position, works out why from the live results page, and rewrites titles, snippets or content to win more clicks, with a fair before and after test and a script that ranks the opportunities. Use when someone asks about "high impressions low clicks", "low CTR in Search Console", "how to improve click-through rate", "my page ranks but nobody clicks", or wants quick SEO wins from rankings they already have.
 license: MIT
 ---
 
-# Low CTR Query Fixes
+# Fix Low CTR in Search Console: High Impressions, Low Clicks
 
 A page in the top few results that few people click is losing traffic it has already earned. Often the cause is a title that does not match the query, a snippet that says nothing, or a results page crowded with other features. Some low CTR cannot be fixed and should be left alone. This skill separates the two.
 
@@ -16,7 +16,7 @@ From Search Console, Performance report, last 3 months, Web search:
 2. Export the Queries table, and separately the Pages table. For query and page together, filter by one page at a time, or use the API, which can return query and page in one table.
 3. Remove brand queries with a regex filter. Brand CTR is naturally high and distorts the picture.
 
-The script [ctr-opportunities.mjs](ctr-opportunities.mjs) reads a Queries export (CSV) and lists rows where CTR is low compared with other queries at a similar position on the same site. Run it with `node ctr-opportunities.mjs Queries.csv`. It uses the site's own numbers as the baseline, because CTR by position varies a lot between industries and result layouts, and published averages do not fit every site.
+The script [ctr-opportunities.mjs](ctr-opportunities.mjs) reads a Queries export (CSV) and lists rows where CTR is low compared with other queries at a similar position on the same site. Run it with `node ctr-opportunities.mjs Queries.csv`. Optional arguments set the minimum impressions (default 100) and the ratio below the band median that counts as low (default 0.5): `node ctr-opportunities.mjs Queries.csv 50 0.6`. It uses the site's own numbers as the baseline, because CTR by position varies a lot between industries and result layouts, and published averages do not fit every site. A band needs at least five queries to get a baseline, so small sites may see few results; lower the minimum impressions, and treat the output as a shortlist to check by hand. The script expects numbers with a dot as the decimal mark (1.5, not 1,5); if the export uses commas for decimals, convert it first.
 
 ## Shortlist
 

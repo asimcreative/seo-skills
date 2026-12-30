@@ -1,10 +1,10 @@
 ---
 name: answer-ready-content
-description: Shapes a page so search engines and AI answer features can lift a clear, correct answer from it, with direct answers under question headings, definitions, steps, tables and visible sources, while keeping the page worth a click. Use when someone asks about "featured snippets", "answer engine optimisation", "AEO", "GEO", "how to show up in AI Overviews", "People also ask", "get cited by AI search", or wants a page to be quoted as the answer.
+description: Shapes a page so search engines and AI answer features can quote a clear, correct answer from it, with direct answers under question headings, steps, tables, visible sources and snippet controls, while keeping the page worth a click. Use when someone asks "how to get a featured snippet", "how to show up in AI Overviews", "answer engine optimization", "AEO", "GEO", "get cited by AI chatbots and AI search", "People also ask", or wants a page to be quoted as the answer.
 license: MIT
 ---
 
-# Answer-Ready Content
+# Answer-Ready Content for Featured Snippets, People Also Ask and AI Overviews
 
 More and more searches end with an answer shown on the results page: a featured snippet, a "People also ask" box, or a generated summary that cites sources. Pages that get quoted share habits: they state the answer plainly, in a format that is easy to extract, near a heading that matches the question, and they are trustworthy enough to cite. This skill applies those habits without turning the page into a list of one-line answers.
 
@@ -12,7 +12,9 @@ More and more searches end with an answer shown on the results page: a featured 
 
 - No one outside the search engines knows exactly how answer features pick sources, and the systems change often. Treat every tactic here as improving the odds, not as a switch.
 - An answer shown on the results page can reduce clicks for simple questions. Target questions where the short answer leads to a deeper need the page serves (steps, a tool, a comparison, a quote).
-- Standard SEO still applies. A page that is not indexed or does not rank in normal results rarely gets used as an answer.
+- Standard SEO still applies. A page that is not indexed or does not rank in normal results rarely gets used as an answer. Google's own documentation on AI features says the usual SEO practices apply and no special markup or file is needed; read the current version of that page before promising anything, since it can change.
+- Be wary of anything sold as an AI-ranking switch, such as an llms.txt file or a special tag. Unless a search engine's official docs say it uses one, present it as unproven.
+- Check the page's snippet controls. A `nosnippet` or very low `max-snippet` value in the robots meta tag, or `data-nosnippet` on the answer text, stops that text from being shown as a snippet. Some sites set these by accident in a theme or plugin.
 
 ## Pick the questions
 

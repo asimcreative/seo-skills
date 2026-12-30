@@ -1,10 +1,10 @@
 ---
 name: keyword-page-mapping
-description: Groups a keyword list into clusters that one page can answer, then assigns each cluster to one existing or planned URL so pages do not compete with each other. Use when someone has a big keyword export and asks "how do I group these keywords", "which page should target which keyword", wants keyword clustering, a keyword map, a content plan from keywords, or is planning site structure for a new site or section.
+description: Groups a keyword list into clusters that one page can answer, using search results overlap, then assigns each cluster to one existing or planned URL so pages do not compete with each other. Use when someone has a big keyword export and asks "how do I group these keywords", "keyword clustering", "which page should target which keyword", "make a keyword map", "content plan from keywords", or is planning site structure for a new site or section.
 license: MIT
 ---
 
-# Keyword to Page Mapping
+# Keyword Clustering and Keyword-to-Page Mapping
 
 A keyword map says, for every target search, which single URL is meant to rank for it. It stops two pages from fighting over the same term, shows gaps where a page is missing, and gives writers a clear target. The hard part is deciding which keywords belong together.
 
